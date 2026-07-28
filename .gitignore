@@ -1,0 +1,12 @@
+# Python & Virtual Environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Config & Media Files
+.env
+*.mp4
+temp/
+results/
+downloads/
